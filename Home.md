@@ -2,7 +2,7 @@ FRENCH VERSION BELLOW
 
 Reuse of the experimental tasks and analysis scripts
 
-This OSF project provides full transparency and reusability of the materials developed for the study “The processing of ambiguous words without context: Semantic activation, inhibition, selection and controlled retrieval in younger and older adults”.
+This project provides full transparency and reusability of the materials developed for the study “The processing of ambiguous words without context: Semantic activation, inhibition, selection and controlled retrieval in younger and older adults”.
 
 Experimental tasks
 
@@ -42,7 +42,7 @@ FRENCH VERSION
 
 Réutilisation des tâches expérimentales et des scripts d’analyse
 
-Ce projet OSF met à disposition l’ensemble des matériaux et des scripts développés dans le cadre de l’étude « The processing of ambiguous words without context: Semantic activation, inhibition, selection and controlled retrieval in younger and older adults », dans une démarche de transparence et de réplicabilité.
+Ce projet met à disposition l’ensemble des matériaux et des scripts développés dans le cadre de l’étude « The processing of ambiguous words without context: Semantic activation, inhibition, selection and controlled retrieval in younger and older adults », dans une démarche de transparence et de réplicabilité.
 
 Tâches expérimentales
 
