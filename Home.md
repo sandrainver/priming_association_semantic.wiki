@@ -1,5 +1,7 @@
 FRENCH VERSION BELLOW
 
+See article and analysis at : https://osf.io/jgvre/overview 
+
 Reuse of the experimental tasks and analysis scripts
 
 This project provides full transparency and reusability of the materials developed for the study “The processing of ambiguous words without context: Semantic activation, inhibition, selection and controlled retrieval in younger and older adults”.
